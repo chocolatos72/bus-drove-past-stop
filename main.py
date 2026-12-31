@@ -1,6 +1,7 @@
 import os
 
-# The bus's one-sentence excuse for driving right past the stop.
+# One sentence from the bus itself: it saw the wave, checked the mirror,
+# and still chose the timetable over stopping.
 LINE = "I saw you wave, checked my mirror, and chose the timetable over our relationship."
 
 
